@@ -21,4 +21,4 @@ jobs:
         uses: docker/build-push-action@v6
         with:
           push: true
-          tags: ${{vars.DOCKER_USERNAME}}/FE-devboard:latest
+          tags: ${{vars.DOCKER_USERNAME}}/fe-devboard:latest
