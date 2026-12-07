@@ -14,11 +14,11 @@ jobs:
       - name : Docker set [docker login]
         uses: docker/login-action@v3
         with:
-            username: ${{secrets.DOCKER_USERNAME}}
+            username: ${{vars.DOCKER_USERNAME}}
             password: ${{secrets.DOCKER_PASSWORD}}
         
       - name: build and push images
         uses: docker/build-push-action@v6
         with:
           push: true
-          tags: ${{secrets.DOCKER_USERNAME}}/FE-devboard:latest
+          tags: ${{vars.DOCKER_USERNAME}}/FE-devboard:latest
